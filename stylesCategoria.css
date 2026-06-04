@@ -1,0 +1,59 @@
+body {
+    background-color: #0b0e14; /* El fondo oscuro de tu imagen */
+    color: #f5f6fa; /* Texto claro para que contraste */
+    padding: 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #161b26; /* Un gris azulado oscuro */
+    padding: 15px 5%;
+    border-bottom: 1px solid #232a3c;
+}
+
+.navbar .logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.navbar nav a {
+    color: #8b92a5; /* Color gris suave para los enlaces */
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.imagen-juego{
+    width:600px;
+    height:300px;
+
+    background:#222;
+
+    border-radius:10px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.imagen-juego img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:10px;
+}
+.tarjeta-juego{
+    display:flex;
+    gap:15px;
+    margin:30px;
+    flex-wrap:wrap;
+}
+
+.imagen-juego:hover{
+    width:100%;
+    transform:scale(1.05);
+    transition:transform 0.3s;
+}

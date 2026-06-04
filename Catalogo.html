@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameHub - Catalogo de Juegos</title>
+    <link rel="stylesheet" href="stylesCategoria.css">
+</head>
+<body style="font-family: Arial, sans-serif; padding: 20px;">
+
+    <header>
+        
+            <h2>GameHub</h2>
+            <nav>
+                <a href="Inicio.html">Tienda</a>
+                <a href="Catalogo.html">Categorías</a>
+                <a href="Ofertas.html">Ofertas</a>
+                <a href="Novedades.html">Novedades</a>
+            </nav>
+            <br>
+            <input type ="text" placeholder ="Buscar juegos..." >
+            
+    </header>
+    <hr> 
+    <aside><!--envuelve el contenido que esta relacionado indirectamente con el tema principal de la pagina -->
+         <h3> Filtros </h3>
+         <h4> Género </h4>
+         <label> <input type="checkbox" id="accion"> Acción </label><br>
+         <label> <input type="checkbox" id="aventura"> Aventura </label><br>
+         <label> <input type="checkbox" id="rol"> Rol </label>
+    </aside>
+
+    <hr><!--linea horizontal -->
+    <section>
+        <h2> CATÁLOGO DE JUEGOS </h2>
+        
+        <div>
+            <h3> Elden Ring </h3>
+            <p>Genero: RPG, Aventura</p>
+            <P><b>Precio: 199.00</b></P>
+        </div>
+
+                
+        <div>
+            <h3> Red Dead Redemption 2 </h3>
+            <p>Genero: Aventura, Acción</p>
+            <P><b>Precio: 199.00</b></P>
+        </div>
+    </section>
+
+   
+    <main>
+        <div>
+            <h2>Filtros</h2>
+            <div>
+                <label><input type="checkbox" id="accion"> Acción</label><br>
+                <label><input type="checkbox" id="aventura"> Aventura</label><br>
+                <label><input type="checkbox" id="rol"> Rol</label><br>
+                <label><input type="checkbox"> Estrategia</label><br>
+                <label><input type="checkbox"> Deportes</label><br>
+                <label><input type="checkbox"> Carreras</label><br>
+                <label><input type="checkbox"> Indie</label><br>
+                <label><input type="checkbox"> Terror</label><br>
+                <label><input type="checkbox"> Simulación</label><br>
+            <button class="btnFiltro">Aplicar Filtros</button>
+            </div>
+        </div>
+
+        <div class="tarjeta-juego">
+            <img src="hogwarts.jpg" alt="Hogwarts Legacy" class="imagen-juego">
+
+            <h3 class="nombre-juego">Hogwarts Legacy</h3>
+            <span class="precio-juego">S/ 139.90</span>
+
+            <button class="boton-agregar">Agregar</button>
+        </div>
+
+    <div class="CatalogoJuegos">
+        <div class="tarjeta-juego">
+            <img src="imagenes/hogwarts.jpg" alt="Hogwarts Legacy" class="imagen-juego">
+
+            <h3 class="nombre-juego">God of War Ragnarök</h3>
+            <span class="precio-juego">S/ 199.90</span>
+
+            <button class="boton-agregar">Agregar</button>
+        </div>
+
+        <div class="tarjeta-juego">
+            <img src="imagenes/God_of_War_Ragnarok.jpeg" alt="God of War Ragnarök" class="imagen-juego">
+
+            <h3 class="nombre-juego">God of War Ragnarök</h3>
+            <span class="precio-juego">S/ 199.90</span>
+
+            <button class="boton-agregar">Agregar</button>
+        </div>
+
+        <div class="tarjeta-juego">
+            <img src="imagenes/Red_Dead_Redemption _2.jpeg" alt="Red Dead Redemption 2" class="imagen-juego">
+
+            <h3 class="nombre-juego">Red Dead Redemption 2</h3>
+            <span class="precio-juego">S/ 149.90</span>
+
+            <button class="boton-agregar">Agregar</button>
+        </div>
+
+        <div class="paginas">
+            <button class="pag-antes"><</button>
+            <button class="pag-numero activo">1</button>
+            <button class="pag-numero">2</button>
+            <button class="pag-numero">3</button>
+            <span class="puntitos">...</span>
+            <button class="pag-numero">10</button>
+            <button class="pag-despues">></button>
+        </div>
+
+    </div>
+
+
+    </main>
+
+    <footer class="PiePagina">
+        <div class="Cuenta">
+            <h3>Cuenta</h3>
+            <ul>
+                <li><a href="#">Iniciar sesión</a></li>
+                <li><a href="#">Registrarse</a></li>
+                <li><a href="#">Mi cuenta</a></li>
+            </ul>
+        </div>
+
+        <div class="Ayuda">
+            <h3>Ayuda</h3>
+            <ul>
+                <li><a href="#">Preguntas frecuentes</a></li>
+                <li><a href="#">Política de devoluciones</a></li>
+                <li><a href="#">Soporte técnico</a></li>
+            </ul>
+        </div>
+
+        <h3>Métodos     de pago</h3>
+        <div class="MetodosPago">
+            <img src="imagenes/visa.png" alt="Visa" style="width: 50px; margin-right: 10px;">
+            <img src="imagenes/mastercard.png" alt="MasterCard" style="width: 50px; margin-right: 10px;">
+            <img src="imagenes/paypal.png" alt="PayPal" style="width: 50px; margin-right: 10px;">
+        </div>
+
+
+
+        <div class="Contacto">
+            <h3>Contáctanos</h3>
+            <p>Email: GameHub@gmail.com</p>
+            <p>Teléfono: +1 234 567 890</p>
+        </div>
+        <p>2026 GameHub. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
